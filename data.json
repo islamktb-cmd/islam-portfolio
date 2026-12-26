@@ -1,0 +1,115 @@
+{
+  "profile": {
+    "name_ar": "إسلام أسامة قطب",
+    "name_en": "Islam Osama Kotb",
+    "headline_ar": "مبرمج بايثون | محلل بيانات | تعلم الآلة | مدرب IT معتمد",
+    "headline_en": "Data Scientist | AI Engineer | Data Analytics | Python Developer | Trainer",
+    "about_ar": "محترف متعدد المهارات أجمع بين خبرة تمتد لـ 15 عاماً في مجال التدريب وبناء القدرات، وشغف عميق بتطوير الحلول البرمجية بـ Python وتحليل البيانات باستخدام SQL وExcel وPower BI. أسعى دائماً لتحويل البيانات والأفكار المعقدة إلى أدوات عملية ولوحات بيانات واضحة تساعد في اتخاذ القرار، وأطوّر مهاراتي حالياً في مجالات علوم البيانات والذكاء الاصطناعي (Data Science & AI).",
+    "about_en": "Versatile professional combining 15 years of training and coaching experience with strong technical skills in Python development and data analytics (SQL, Excel, Power BI). I focus on turning complex data and requirements into clean, modular software tools and actionable dashboards that support better decision-making, while actively expanding my expertise in Data Science and AI.",
+    "contact": {
+      "email": "islamktb@gmail.com",
+      "whatsapp": ["+201125744744", "+201280044485"],
+      "linkedin": "https://www.linkedin.com/in/islam-kotb-b8004441b/",
+      "github": "https://github.com/islamktb-cmd"
+    }
+  },
+  "experience": [
+    {
+      "role_ar": "مدرب معتمد في مجال تكنولوجيا المعلومات (IT)",
+      "role_en": "Certified IT Trainer",
+      "org_ar": "شركة توزيع كهرباء الإسكندرية",
+      "org_en": "Alexandria Electricity Distribution Company",
+      "period_ar": "خبرة 15 سنة",
+      "period_en": "15 Years Experience",
+      "desc_ar": "تدريب وتأهيل ما يقارب 3,000 إلى 5,000 متدرب في مجالات تكنولوجيا المعلومات وتطبيقات الحاسب الآلي، وبناء القدرات العملية للفرق.",
+      "desc_en": "Trained and mentored approximately 3,000 to 5,000 trainees in IT and computer applications, focusing on practical skill-building."
+    }
+  ],
+  "education": [
+    {
+      "title_ar": "دبلومة علوم البيانات والذكاء الاصطناعي (Data Science & AI)",
+      "title_en": "Data Science & AI Diploma",
+      "org_ar": "AMIT Learning",
+      "org_en": "AMIT Learning",
+      "year_ar": "2026 — قيد الدراسة (In Progress)",
+      "year_en": "2026 — In Progress"
+    },
+    {
+      "title_ar": "دبلومة تحليل البيانات (Data Analysis Diploma)",
+      "title_en": "Data Analysis Diploma",
+      "org_ar": "AMIT Learning",
+      "org_en": "AMIT Learning",
+      "year_ar": "2026",
+      "year_en": "2026"
+    },
+    {
+      "title_ar": "بكالوريوس تجارة — إدارة أعمال",
+      "title_en": "Bachelor of Commerce — Business Administration",
+      "org_ar": "كلية التجارة",
+      "org_en": "Faculty of Commerce",
+      "year_ar": "2002",
+      "year_en": "2002"
+    },
+    {
+      "title_ar": "دبلومة علوم الحاسب",
+      "title_en": "Diploma in Computer Science",
+      "org_ar": "أكاديمية السادات للعلوم الإدارية",
+      "org_en": "Sadat Academy for Management Sciences",
+      "year_ar": "1995",
+      "year_en": "1995"
+    }
+  ],
+  "skills": [
+    "Python",
+    "OOP",
+    "NumPy",
+    "Pandas",
+    "SQL",
+    "Power BI",
+    "Data Cleaning",
+    "ETL",
+    "Dashboards",
+    "Excel",
+    "Streamlit",
+    "Git & GitHub",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "title_ar": "تحليل بيانات التجارة الإلكترونية Olist",
+      "title_en": "Olist E-Commerce Analytics",
+      "desc_ar": "مشروع التخرج لتحليل أداء المتاجر والشحن وتجربة العملاء باستخدام Python وPower BI ونموذج Star Schema ومقاييس DAX.",
+      "desc_en": "Graduation project analyzing e-commerce sales, logistics, and delivery performance using Python, Power BI, Star Schema modeling, and DAX.",
+      "tools": ["Power BI", "Python", "DAX", "Star Schema"],
+      "live_url": "",
+      "github_url": "https://github.com/islamktb-cmd/olist-ecommerce-analytics"
+    },
+    {
+      "title_ar": "متتبع المصاريف الشخصية (Personal Expense Tracker)",
+      "title_en": "Personal Expense Tracker",
+      "desc_ar": "تطبيق معياري بـ Python OOP لإدارة المصاريف، الحفظ الذري في ملفات، التقارير الإحصائية، والرسوم البيانية التفاعلية.",
+      "desc_en": "Modular Python OOP application for expense tracking with atomic file persistence, statistical summaries, filtering, and interactive charts.",
+      "tools": ["Python", "OOP", "Streamlit"],
+      "live_url": "https://islam-personal-expense-tracker.streamlit.app/",
+      "github_url": "https://github.com/islamktb-cmd/personal-expense-tracker"
+    },
+    {
+      "title_ar": "الآلة الحاسبة المعيارية (Modular Calculator)",
+      "title_en": "Modular Calculator",
+      "desc_ar": "آلة حاسبة تفاعلية مبنية بـ Python OOP مع فصل منطق الحسابات عن الواجهة وسجل للعمليات السابقة.",
+      "desc_en": "Interactive modular calculator built with Python OOP, separating business logic from the UI with a stateful calculation history.",
+      "tools": ["Python", "OOP", "Streamlit"],
+      "live_url": "https://islam-calculator.streamlit.app/",
+      "github_url": "https://github.com/islamktb-cmd"
+    },
+    {
+      "title_ar": "محاكي الصراف الآلي (ATM Simulation)",
+      "title_en": "ATM Simulation",
+      "desc_ar": "محاكي صراف آلي يركز على دقة الحسابات المالية باستخدام Decimal والتحقق من الرقم السري وعدد المحاولات.",
+      "desc_en": "ATM simulator focused on exact financial arithmetic using Python's Decimal, PIN authentication with retry limits, and input validation.",
+      "tools": ["Python", "Decimal", "Streamlit"],
+      "live_url": "https://islam-atm-simulation.streamlit.app/",
+      "github_url": "https://github.com/islamktb-cmd"
+    }
+  ]
+}
